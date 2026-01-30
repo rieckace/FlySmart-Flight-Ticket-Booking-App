@@ -1,4 +1,4 @@
-# ✈️ Udaan - Flight Booking System
+# ✈️ FlySmart - Flight Booking System
 
 A modern, full‑stack flight booking application with an integrated wallet system, built with the MERN stack and prepared for deployment on Render (backend) and Vercel (frontend).
 
@@ -30,7 +30,7 @@ Table of contents
 ## 📝 Overview
 
 This README is the canonical project overview for the repository:
-https://github.com/kritikasapkota/udaan-codebase
+https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App
 
 It is written to be HR-friendly (clear installation steps, credentials for demo, and deployment notes). Keep secrets out of version control; use `.env` files and secret managers.
 
@@ -124,8 +124,8 @@ Prerequisites
 
 1) Clone the repository
 ```bash
-git clone https://github.com/kritikasapkota/udaan-codebase.git
-cd udaan-codebase
+https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App.git
+cd FlySmart-Flight-Ticket-Booking-App
 ```
 
 2) Install dependencies
@@ -376,17 +376,17 @@ Files to include in repo for community:
 - ISSUE_TEMPLATE(s) — for bug/feature requests
 
 Links:
-- Issues: https://github.com/kritikasapkota/udaan-codebase/issues
-- Contributing: https://github.com/kritikasapkota/udaan-codebase/blob/main/CONTRIBUTING.md (create this if missing)
-- Code of Conduct: https://github.com/kritikasapkota/udaan-codebase/blob/main/CODE_OF_CONDUCT.md (create this if missing)
+- Issues: https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App/issues
+- Contributing: https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App/blob/main/CONTRIBUTING.md 
+- Code of Conduct: https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App/blob/main/CODE_OF_CONDUCT.md
 
 ---
 
 ## 📄 License & Author
 
-Licensed under the MIT License — see [LICENSE](https://github.com/kritikasapkota/udaan-codebase/blob/main/LICENSE).
+Licensed under the MIT License — see [LICENSE](https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App/blob/main/LICENSE).
 
-Author: Udaan Flight Booking Team — repository maintained at https://github.com/kritikasapkota/udaan-codebase
+Author: FlySmart Flight Booking Team — repository maintained at https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App
 
 ---
 
@@ -400,7 +400,7 @@ Author: Udaan Flight Booking Team — repository maintained at https://github.co
 ## 📞 Support
 
 For issues or questions:
-- Open an issue: https://github.com/kritikasapkota/udaan-codebase/issues
+- Open an issue: https://github.com/rieckace/FlySmart-Flight-Ticket-Booking-App/issues
 - Read DEPLOYMENT_GUIDE.md for deployment-specific help
 
 ---
